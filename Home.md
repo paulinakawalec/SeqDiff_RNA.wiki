@@ -1,8 +1,8 @@
-Welcome to the SeqDiff_RNA wiki!
+**### RNA-Seq Differential Expression Pipeline**
 
 **Input:**
 Paired-end RNA-seq FASTQ files 
 data found at: /homes/hwheeler/Data/Cavanaugh_Lab/
 
-**Output**
+**Output:**
 Statistical test results from differential expression analysis and explanation of what they mean.
