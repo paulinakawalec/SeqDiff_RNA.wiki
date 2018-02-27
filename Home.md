@@ -1,4 +1,4 @@
-**### RNA-Seq Differential Expression Pipeline**
+**###RNA-Seq Differential Expression Pipeline**
 
 **Input:**
 Paired-end RNA-seq FASTQ files 
